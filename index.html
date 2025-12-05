@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>La Inerrancia de las Escrituras — Estudio Apologético</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --bg: #f5f1eb;
+      --card: #ffffff;
+      --muted: #5d5047;
+      --accent: #2c5e7f;
+      --accent-2: #4a8db7;
+      --accent-light: #e8f0f7;
+      --maxw: 1200px;
+      --shadow: 0 10px 30px rgba(30, 41, 51, 0.12);
+      --shadow-light: 0 6px 20px rgba(30, 41, 51, 0.06);
+      --border-radius: 12px;
+    }
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: Montserrat, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, var(--bg), #f0ebe5);
+      color: #2b2a27;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    
+    .container {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 20px;
+    }
+    
+    /* Header */
+    .church-header {
+      text-align: center;
+      padding: 25px 0;
+      border-bottom: 1px solid rgba(44, 94, 127, 0.2);
+      margin-bottom: 30px;
+      position: relative;
+    }
+    
+    .church-name {
+      font-family: Merriweather, serif;
+      font-size: 28px;
+      color: var(--accent);
+      margin-bottom: 8px;
+      letter-spacing: 0.5px;
+    }
+    
+    .church-motto {
+      font-size: 16px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    
+    .header-icon {
+      position: absolute;
+      top: 25px;
+      right: 20px;
+      color: var(--accent);
+      font-size: 24px;
+    }
+    
+    /* Hero Section */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 30px;
+      align-items: center;
+      background: linear-gradient(135deg, rgba(44, 94, 127, 0.05) 0%, rgba(44, 94, 127, 0.01) 100%);
+      border-radius: var(--border-radius);
+      padding: 35px;
+      margin-bottom: 40px;
+      box-shadow: var(--shadow-light);
+      border: 1px solid rgba(44, 94, 127, 0.1);
+    }
+    
+    @media (min-width: 768px) {
+      .hero {
+        grid-template-columns: 1.2fr 1fr;
+      }
+    }
+    
+    .hero-content h1 {
+      font-family: Merriweather, serif;
+      font-size: 38px;
+      color: #2c3e50;
+      margin-bottom: 15px;
+      line-height: 1.2;
+    }
+    
+    .eyebrow {
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      font-size: 13px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      display: inline-block;
+      padding: 5px 12px;
+      background-color: var(--accent-light);
+      border-radius: 20px;
+    }
+    
+    .lead {
+      color: var(--muted);
+      font-size: 18px;
+      margin-bottom: 25px;
+      line-height: 1.7;
+    }
+    
+    .hero-image {
+      border-radius: var(--border-radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      position: relative;
+      height: 100%;
+      min-height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .hero-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    
+    .hero-image-placeholder {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(45deg, var(--accent), var(--accent-2));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      flex-direction: column;
+      padding: 30px;
+      text-align: center;
+    }
+    
+    .placeholder-icon {
+      font-size: 60px;
+      margin-bottom: 20px;
+    }
+    
+    /* Magazine Layout */
+    .magazine-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+    
+    @media (min-width: 992px) {
+      .magazine-layout {
+        grid-template-columns: 2fr 1fr;
+      }
+    }
+    
+    /* Cards */
+    .card {
+      background: var(--card);
+      border-radius: var(--border-radius);
+      padding: 30px;
+      margin-bottom: 30px;
+      box-shadow: var(--shadow-light);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border-left: 4px solid transparent;
+    }
+    
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(30, 41, 51, 0.1);
+      border-left-color: var(--accent);
+    }
+    
+    .evidence-card {
+      border-left-color: var(--accent);
+    }
+    
+    .card-header {
+      display: flex;
+      align-items: center;
+      margin-bottom: 25px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(44, 94, 127, 0.1);
+    }
+    
+    .card-number {
+      background: var(--accent);
+      color: white;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      margin-right: 18px;
+      font-size: 18px;
+      box-shadow: 0 4px 8px rgba(44, 94, 127, 0.2);
+    }
+    
+    .card-title {
+      font-family: Merriweather, serif;
+      font-size: 26px;
+      color: #2c3e50;
+      margin: 0;
+    }
+    
+    .card-subtitle {
+      font-family: Merriweather, serif;
+      font-size: 22px;
+      color: var(--accent);
+      margin: 20px 0 15px;
+      padding-left: 10px;
+      border-left: 3px solid var(--accent);
+    }
+    
+    .card-content {
+      color: var(--muted);
+    }
+    
+    .card-content ul, .card-content ol {
+      padding-left: 25px;
+      margin-bottom: 20px;
+    }
+    
+    .card-content li {
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+    
+    /* Evidence sections */
+    .evidence-section {
+      margin-bottom: 25px;
+    }
+    
+    .evidence-title {
+      display: flex;
+      align-items: center;
+      font-family: Merriweather, serif;
+      font-size: 20px;
+      color: var(--accent);
+      margin-bottom: 15px;
+    }
+    
+    .evidence-icon {
+      margin-right: 10px;
+      font-size: 20px;
+    }
+    
+    /* Two-column layout for cards */
+    .two-columns {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 25px;
+      margin: 25px 0;
+    }
+    
+    @media (min-width: 768px) {
+      .two-columns {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    
+    /* Quote */
+    .quote {
+      border-left: 4px solid var(--accent);
+      padding: 20px 25px;
+      margin: 25px 0;
+      background: linear-gradient(180deg, #fff 0%, rgba(74, 141, 183, 0.05) 100%);
+      border-radius: 0 8px 8px 0;
+      font-style: italic;
+    }
+    
+    .quote-text {
+      font-family: Merriweather, serif;
+      font-size: 22px;
+      color: var(--accent);
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+    
+    .quote-reference {
+      text-align: right;
+      font-size: 15px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    
+    /* Interactive Elements */
+    .interactive-element {
+      background: linear-gradient(135deg, #f0f7fc, #e8f0f7);
+      border-radius: 10px;
+      padding: 20px;
+      margin: 25px 0;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      border: 1px solid rgba(44, 94, 127, 0.1);
+    }
+    
+    .interactive-element:hover {
+      background: linear-gradient(135deg, #e8f0f7, #d9e8f3);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(44, 94, 127, 0.1);
+    }
+    
+    .interactive-title {
+      font-family: Merriweather, serif;
+      font-size: 18px;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    
+    /* Sidebar */
+    .sidebar {
+      background: transparent;
+    }
+    
+    .sidebar-card {
+      background: var(--card);
+      border-radius: var(--border-radius);
+      padding: 25px;
+      margin-bottom: 30px;
+      box-shadow: var(--shadow-light);
+    }
+    
+    .sidebar-title {
+      font-family: Merriweather, serif;
+      font-size: 22px;
+      color: #2c3e50;
+      margin-bottom: 20px;
+      padding-bottom: 15px;
+      border-bottom: 1px solid rgba(44, 94, 127, 0.1);
+    }
+    
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 15px;
+    }
+    
+    .tag {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      color: white;
+      padding: 8px 15px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 500;
+      box-shadow: 0 3px 6px rgba(44, 94, 127, 0.2);
+    }
+    
+    /* Questions Section */
+    .questions-section {
+      margin-top: 40px;
+    }
+    
+    .question-item {
+      background: linear-gradient(180deg, #fff 0%, #f9fbfd 100%);
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 15px;
+      border-left: 3px solid var(--accent);
+    }
+    
+    .question-text {
+      font-weight: 600;
+      color: #2c3e50;
+      margin-bottom: 15px;
+    }
+    
+    .answer-text {
+      color: var(--muted);
+      padding: 15px;
+      background-color: rgba(44, 94, 127, 0.05);
+      border-radius: 8px;
+      border-left: 3px solid var(--accent-2);
+    }
+    
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 40px 0;
+      margin-top: 50px;
+      color: var(--muted);
+      font-size: 15px;
+      border-top: 1px solid rgba(44, 94, 127, 0.1);
+    }
+    
+    /* Stats & Numbers */
+    .stats-box {
+      display: flex;
+      justify-content: space-around;
+      text-align: center;
+      margin: 30px 0;
+    }
+    
+    .stat-item {
+      padding: 20px;
+    }
+    
+    .stat-number {
+      font-family: Merriweather, serif;
+      font-size: 36px;
+      color: var(--accent);
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+    
+    .stat-label {
+      color: var(--muted);
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    
+    /* Responsive Adjustments */
+    @media (max-width: 767px) {
+      .container {
+        padding: 15px;
+      }
+      
+      .hero {
+        padding: 25px 20px;
+      }
+      
+      .hero-content h1 {
+        font-size: 30px;
+      }
+      
+      .card {
+        padding: 25px 20px;
+      }
+      
+      .card-title {
+        font-size: 22px;
+      }
+      
+      .header-icon {
+        display: none;
+      }
+      
+      .stats-box {
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+    
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .fade-in {
+      animation: fadeIn 0.6s ease forwards;
+    }
+    
+    .delay-1 { animation-delay: 0.1s; opacity: 0; }
+    .delay-2 { animation-delay: 0.2s; opacity: 0; }
+    .delay-3 { animation-delay: 0.3s; opacity: 0; }
+    .delay-4 { animation-delay: 0.4s; opacity: 0; }
+    .delay-5 { animation-delay: 0.5s; opacity: 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Church Header -->
+    <header class="church-header">
+      <div class="church-name">Iglesia Bautista de Sola</div>
+      <div class="church-motto">Solo Cristo Salva</div>
+      <div class="header-icon">
+        <i class="fas fa-bible"></i>
+      </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero fade-in">
+      <div class="hero-content">
+        <div class="eyebrow">Clase Apologética</div>
+        <h1>Defendiendo la Inerrancia Bíblica</h1>
+        <p class="lead">La Biblia no contiene errores en sus manuscritos originales. Esta inerrancia se aplica a detalles geográficos, científicos, históricos y teológicos, porque procede de un Dios perfecto que no puede producir un documento con errores.</p>
+        
+        <div class="interactive-element" onclick="scrollToSection('introduction')">
+          <div class="interactive-title">Comenzar Estudio</div>
+          <p>Explora la evidencia histórica, científica, geográfica y profética de la inerrancia bíblica</p>
+        </div>
+      </div>
+      
+      <div class="hero-image">
+        <div class="hero-image-placeholder">
+          <div class="placeholder-icon">
+            <i class="fas fa-scroll"></i>
+          </div>
+          <h3 style="color: white; margin-bottom: 10px;">Inerrancia Bíblica</h3>
+          <p style="color: rgba(255,255,255,0.9);">"La Escritura no puede ser quebrantada"<br>Juan 10:35</p>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Stats -->
+    <div class="stats-box fade-in delay-1">
+      <div class="stat-item">
+        <div class="stat-number">4</div>
+        <div class="stat-label">Tipos de Evidencia</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">15+</div>
+        <div class="stat-label">Ejemplos Históricos</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">300+</div>
+        <div class="stat-label">Profecías Cumplidas</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">1 en 10¹⁷</div>
+        <div class="stat-label">Probabilidad Estadística</div>
+      </div>
+    </div>
+    
+    <!-- Magazine Layout -->
+    <div class="magazine-layout">
+      <main class="main-content">
+        <!-- Introduction -->
+        <section class="card fade-in delay-2" id="introduction">
+          <div class="card-header">
+            <div class="card-number">1</div>
+            <h2 class="card-title">¿Por qué defender la Inerrancia?</h2>
+          </div>
+          <div class="card-content">
+            <p>La inerrancia afirma que la Biblia no contiene errores en sus manuscritos originales, donde fue inspirada por Dios. Esto parte del hecho de que Dios es el autor de la Biblia. El carácter de un Dios perfecto, no puede producir un documento con errores.</p>
+            
+            <div class="quote">
+              <div class="quote-text">"No penséis que he venido para abrogar la ley o los profetas; no he venido para abrogar, sino para cumplir. Porque de cierto os digo que hasta que pasen el cielo y la tierra, ni una jota ni una tilde pasará de la ley, hasta que todo se haya cumplido."</div>
+              <div class="quote-reference">Mateo 5:17-18</div>
+            </div>
+            
+            <p>Dios inspiró las Escrituras sin anular la personalidad de los autores humanos. Lucas, médico, usó términos médicos; Mateo, contador, incluyó detalles numéricos; Juan escribió de manera simple mientras Pablo con complejidad. Dios usó el conocimiento real que tenían las personas, pero guiando cada palabra que estaría en el texto.</p>
+            
+            <div class="interactive-element" onclick="toggleContent('intro-more')">
+              <div class="interactive-title">Pregunta Clave</div>
+              <p>¿Por qué es importante entender que la Biblia es la verdadera Palabra de Dios y no fue inventada por hombres?</p>
+              <div id="intro-more" style="display: none; margin-top: 20px; padding: 15px; background-color: rgba(44, 94, 127, 0.05); border-radius: 8px;">
+                <p>La doctrina de la inerrancia es fundamental porque si la Biblia contiene errores en áreas verificables (historia, geografía, ciencia), ¿cómo podemos confiar en sus afirmaciones teológicas sobre Dios, la salvación y la vida eterna? La credibilidad del mensaje cristiano depende de la fiabilidad del documento que lo contiene.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        
+        <!-- Evidence 1: Historical -->
+        <section class="card evidence-card fade-in delay-2">
+          <div class="card-header">
+            <div class="card-number">2</div>
+            <h2 class="card-title">Evidencia Histórica: La Biblia como Documento Fiable</h2>
+          </div>
+          <div class="card-content">
+            <div class="evidence-section">
+              <div class="evidence-title">
+                <i class="fas fa-landmark evidence-icon"></i>
+                <h3>Precisión en Detalles Verificables</h3>
+              </div>
+              <p>La Biblia menciona reyes, ciudades, batallas y costumbres que la arqueología ha confirmado repetidamente.</p>
+              
+              <div class="two-columns">
+                <div>
+                  <h4>Rey Darío el Medo (Daniel 6)</h4>
+                  <p>Críticos negaban su historicidad, pero descubrimientos recientes de tablillas babilonias identifican a "Gubaru" o "Ugbaru", un gobernador medo que Ciro puso sobre Babilonia, correspondiendo exactamente a la descripción bíblica.</p>
+                </div>
+                
+                <div>
+                  <h4>Poncio Pilato</h4>
+                  <p>Se dudaba de su existencia hasta que en 1961 se halló en Cesarea la "Piedra de Pilato" con su nombre y título exacto: "Prefecto de Judea".</p>
+                </div>
+              </div>
+              
+              <div class="two-columns">
+                <div>
+                  <h4>Casa de David</h4>
+                  <p>La crítica negaba a David como figura legendaria. En 1993, se descubrió en Tel Dan una estela aramea del siglo IX a.C. que menciona la "Casa de David", confirmando su dinastía histórica.</p>
+                </div>
+                
+                <div>
+                  <h4>Sinceridad al Registrar Fracasos</h4>
+                  <p>Un documento fabricado exalta a sus héroes. La Biblia registra con crudeza las faltas de sus grandes figuras (la infidelidad de David, la negación de Pedro). Esto apunta a un registro veraz.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        
+        <!-- Evidence 2: Scientific -->
+        <section class="card evidence-card fade-in delay-3">
+          <div class="card-header">
+            <div class="card-number">3</div>
+            <h2 class="card-title">Evidencia Científica y Cosmológica: Precisión Anticipada</h2>
+          </div>
+          <div class="card-content">
+            <div class="evidence-section">
+              <div class="evidence-title">
+                <i class="fas fa-atom evidence-icon"></i>
+                <h3>Afirmaciones que Desafían su Época</h3>
+              </div>
+              <p>La ciencia confirmó siglos después verdades declaradas en la Biblia, cuando el conocimiento común de la época era distinto.</p>
+              
+              <ul>
+                <li><strong>La Redondez de la Tierra:</strong> Isaías 40:22 habla del "círculo de la tierra" (hebreo: khug). En un mundo que imaginaba la tierra plana, el texto sugiere una forma esférica.</li>
+                <li><strong>Gravedad en el Vacío:</strong> Job 26:7 dice que Dios "cuelga la tierra sobre nada", describiendo la gravedad en el vacío espacial.</li>
+                <li><strong>Ciclo del Agua:</strong> Está descrito poéticamente pero con precisión en Eclesiastés 1:7 y Job 36:27-28.</li>
+                <li><strong>Importancia de la Sangre:</strong> Levítico 17:11 declara: "la vida de la carne en la sangre está". La ciencia moderna confirmó que es el vehículo esencial del oxígeno.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        
+        <!-- Evidence 3: Geographical -->
+        <section class="card evidence-card fade-in delay-3">
+          <div class="card-header">
+            <div class="card-number">4</div>
+            <h2 class="card-title">Evidencia Geográfica: El Texto Conoce el Terreno</h2>
+          </div>
+          <div class="card-content">
+            <div class="evidence-section">
+              <div class="evidence-title">
+                <i class="fas fa-map-marked-alt evidence-icon"></i>
+                <h3>Detalles que Solo un Testigo Presencial Podría Saber</h3>
+              </div>
+              
+              <div class="two-columns">
+                <div>
+                  <h4>El Estanque de Betesda (Juan 5:1-9)</h4>
+                  <p>La descripción del estanque con "cinco pórticos" fue considerada simbólica por escépticos hasta que excavaciones en Jerusalén descubrieron ese estanque, exactamente con cinco pórticos.</p>
+                </div>
+                
+                <div>
+                  <h4>Naufragio de Pablo (Hechos 27)</h4>
+                  <p>El relato es un diario náutico de primer nivel. Expertos confirmaron que cada detalle del viaje, los vientos, las corrientes y la bahía de San Pablo en Malta, son geográfica y náuticamente precisos.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        
+        <!-- Evidence 4: Prophetic -->
+        <section class="card evidence-card fade-in delay-4">
+          <div class="card-header">
+            <div class="card-number">5</div>
+            <h2 class="card-title">Evidencia Profética: El Sello Divino</h2>
+          </div>
+          <div class="card-content">
+            <div class="evidence-section">
+              <div class="evidence-title">
+                <i class="fas fa-crown evidence-icon"></i>
+                <h3>Cumplimiento Profético de Alta Precisión</h3>
+              </div>
+              
+              <p>La profecía bíblica, específica y detallada, va más allá de la predicción política general.</p>
+              
+              <h4 class="card-subtitle">Profecías sobre Ciudades</h4>
+              <div class="two-columns">
+                <div>
+                  <h5>Tiro (Ezequiel 26)</h5>
+                  <p>Profetizado (c. 590 a.C.) que sería arrasada por Nabucodonosor, sus ruinas echadas al mar, y nunca más reedificada. Se cumplió históricamente.</p>
+                </div>
+                
+                <div>
+                  <h5>Ciro (Isaías 44:28-45:1)</h5>
+                  <p>Isaías nombra por su nombre al rey Ciro 150 años antes de su nacimiento, y describe su misión: permitir la reconstrucción de Jerusalén.</p>
+                </div>
+              </div>
+              
+              <h4 class="card-subtitle">Profecías Mesiánicas sobre Jesús</h4>
+              <ul>
+                <li><strong>Lugar de Nacimiento:</strong> Miqueas 5:2 (c. 700 a.C.) profetiza Belén como lugar de nacimiento del Mesías.</li>
+                <li><strong>Entrada Triunfal:</strong> Zacarías 9:9 (c. 500 a.C.) describe al rey humilde cabalgando un pollino.</li>
+                <li><strong>Traición por 30 Piezas:</strong> Zacarías 11:12-13 predice la traición por 30 piezas de plata.</li>
+                <li><strong>Crucifixión:</strong> Salmo 22 (c. 1000 a.C.) describe detalles de la crucifixión siglos antes de que este método existiera.</li>
+              </ul>
+              
+              <div class="interactive-element" onclick="toggleContent('probability')">
+                <div class="interactive-title">Argumento Estadístico</div>
+                <p>El matemático Peter Stoner calculó la probabilidad de que un hombre cumpliera por azar solo 8 de las profecías mesiánicas más específicas.</p>
+                <div id="probability" style="display: none; margin-top: 20px;">
+                  <p>El resultado fue 1 en 10¹⁷ (un 1 seguido de 17 ceros). Para visualizarlo: es como cubrir el estado de Texas con monedas de plata hasta una altura de 60 cm, marcar una de ellas, revolverlas, y que un hombre con los ojos vendados encuentre la moneda marcada al primer intento. Jesús cumplió no 8, sino cientos de profecías.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        
+        <!-- Jesus' Testimony -->
+        <section class="card fade-in delay-4">
+          <div class="card-header">
+            <div class="card-number">6</div>
+            <h2 class="card-title">La Auto-Testimoniación de Jesucristo</h2>
+          </div>
+          <div class="card-content">
+            <p>Jesús, el Hijo de Dios, trató el Antiguo Testamento como histórica y doctrinalmente inerrante:</p>
+            
+            <ul>
+              <li>Cita a Adán y Eva como reales (Mateo 19:4-5)</li>
+              <li>Se refiere a Jonás en el pez como un hecho histórico (Mateo 12:40)</li>
+              <li>Declara: "La Escritura no puede ser quebrantada" (Juan 10:35)</li>
+            </ul>
+            
+            <div class="quote">
+              <div class="quote-text">"Si Jesús es quien dice ser, su autoridad sella la cuestión. Rechazar la inerrancia es, en última instancia, cuestionar la perspicacia o veracidad de Cristo."</div>
+            </div>
+            
+            <p>En Juan capítulo 6, después de que Jesús compartiera una severa enseñanza, muchos de sus seguidores le dieron la espalda. Jesús preguntó a los doce discípulos si también ellos querían irse. Pedro respondió:</p>
+            
+            <div class="quote">
+              <div class="quote-text">"Señor, ¿a quién iremos? Tú tienes palabras de vida eterna. Y nosotros hemos creído y conocemos que tú eres el Cristo, el Hijo del Dios viviente."</div>
+              <div class="quote-reference">Juan 6:68-69</div>
+            </div>
+          </div>
+        </section>
+        
+        <!-- Questions Section -->
+        <section class="questions-section fade-in delay-5">
+          <h2 class="card-title" style="margin-bottom: 25px;">Preguntas Desafiantes sobre la Biblia y la Fe</h2>
+          
+          <div class="question-item">
+            <div class="question-text">1. Si Jesús es Dios, ¿por qué en la cruz grita: "Dios mío, Dios mío, ¿por qué me has desamparado?" (Mateo 27:46). ¿Significa que la Trinidad se rompió?</div>
+            <div class="answer-text">
+              <p>No. Jesús cita el Salmo 22 entero. Al citar su inicio, está evocando todo el salmo, que es un grito de angustia que termina en una victoria confiada. Esto muestra la profundidad real de su sufrimiento humano, cargando el peso del pecado (2 Corintios 5:21). La comunión eterna del Padre y el Hijo no se "rompe", pero el Hijo experimenta en su humanidad la realidad de la separación que produce el pecado.</p>
+            </div>
+          </div>
+          
+          <div class="question-item">
+            <div class="question-text">2. Si Dios es amor (1 Juan 4:8), ¿cómo explicamos los pasajes donde ordena la destrucción total de pueblos?</div>
+            <div class="answer-text">
+              <p>La respuesta honesta requiere varios puntos: a) Contexto de la teocracia y el herem: Era un juicio único y específico sobre naciones extremadamente perversas (Génesis 15:16), para preservar la pureza del linaje del Mesías. b) Soberanía divina: Dios, como dador de la vida, tiene derecho a retirarla. c) Revelación progresiva: El clímax de la revelación de Dios es Jesús, quien enseña a amar al enemigo.</p>
+            </div>
+          </div>
+          
+          <div class="interactive-element" onclick="toggleContent('more-questions')">
+            <div class="interactive-title">Ver más preguntas desafiantes</div>
+            <p>Haz clic para explorar otras 13 preguntas sobre la fe bíblica</p>
+            <div id="more-questions" style="display: none; margin-top: 20px; text-align: left;">
+              <p>El documento original incluye 15 preguntas desafiantes con respuestas detalladas que abordan temas como:</p>
+              <ul>
+                <li>Libre albedrío vs. soberanía de Dios</li>
+                <li>Justificación por fe vs. obras</li>
+                <li>Dios del Antiguo vs. Nuevo Testamento</li>
+                <li>Rol de la mujer en la iglesia</li>
+                <li>Evangelización y predestinación</li>
+              </ul>
+              <p>Estas preguntas están diseñadas no para destruir la fe, sino para profundizarla, llevándonos de una fe de niño a una fe de adulto que puede contender por la esperanza que hay en nosotros (1 Pedro 3:15).</p>
+            </div>
+          </div>
+        </section>
+        
+        <!-- Conclusion -->
+        <section class="card fade-in delay-5">
+          <div class="card-header">
+            <div class="card-number">7</div>
+            <h2 class="card-title">Conclusión: Un Texto para Meditar</h2>
+          </div>
+          <div class="card-content">
+            <div class="quote">
+              <div class="quote-text">"Las palabras de Jehová son palabras limpias, Como plata refinada en horno de tierra, Purificada siete veces."</div>
+              <div class="quote-reference">Salmo 12:6</div>
+            </div>
+            
+            <p>Este versículo nos recuerda que el proceso de la revelación divina no fue casual. Así como la plata es refinada repetidamente para eliminar toda impureza, la Palabra de Dios ha pasado por el fuego de la soberanía divina para ser "limpia", pura, sin mezcla de error. Nuestra confianza no está en la infalibilidad de los copistas, sino en la fidelidad del Autor.</p>
+            
+            <p><strong>Idea Central:</strong> La Biblia es digna de confianza. Por tanto ella debe regir nuestra fe y nuestra práctica. Los hombres fallan, los hombres se equivocan, pero la palabra del Dios nuestro permanece para siempre.</p>
+            
+            <div class="interactive-element" onclick="scrollToSection('introduction')">
+              <div class="interactive-title">Reflexión Final</div>
+              <p>¿Estás preparado para seguir a Jesús aunque las cosas se pongan difíciles y nos diga cosas que son difíciles de aceptar?</p>
+            </div>
+          </div>
+        </section>
+      </main>
+      
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-card fade-in delay-1">
+          <h3 class="sidebar-title">Evidencias de Inerrancia</h3>
+          <ul>
+            <li>Precisión histórica verificada</li>
+            <li>Confirmación arqueológica</li>
+            <li>Exactitud científica anticipada</li>
+            <li>Precisión geográfica</li>
+            <li>Cumplimiento profético</li>
+            <li>Integridad textual</li>
+            <li>Testimonio de Jesucristo</li>
+          </ul>
+        </div>
+        
+        <div class="sidebar-card fade-in delay-2">
+          <h3 class="sidebar-title">Conceptos Clave</h3>
+          <div class="tags">
+            <div class="tag">Inerrancia</div>
+            <div class="tag">Inspiración</div>
+            <div class="tag">Arqueología Bíblica</div>
+            <div class="tag">Profecía</div>
+            <div class="tag">Manuscritos</div>
+            <div class="tag">Mar Muerto</div>
+            <div class="tag">Canon</div>
+            <div class="tag">Sola Scriptura</div>
+          </div>
+        </div>
+        
+        <div class="sidebar-card fade-in delay-3">
+          <h3 class="sidebar-title">Para Profundizar</h3>
+          <p>Temas para estudio adicional:</p>
+          <ul>
+            <li>Manuscritos del Mar Muerto</li>
+            <li>Confiabilidad del Nuevo Testamento</li>
+            <li>Profecías mesiánicas</li>
+            <li>Arqueología y la Biblia</li>
+            <li>Inspiración y autoría divina</li>
+            <li>Transmisión textual</li>
+          </ul>
+        </div>
+        
+        <div class="sidebar-card fade-in delay-4">
+          <h3 class="sidebar-title">Próxima Clase</h3>
+          <p><strong>Interpretación Bíblica</strong></p>
+          <p>Aprenderemos principios hermenéuticos para interpretar correctamente las Escrituras, entendiendo el contexto histórico, literario y teológico de cada pasaje.</p>
+        </div>
+      </aside>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="footer fade-in delay-5">
+      <p>Iglesia Bautista de Sola — Solo Cristo Salva</p>
+      <p>Clase apologética: Defendiendo la Inerrancia Bíblica</p>
+      <p style="margin-top: 15px; font-size: 14px; color: #888;">"La fe que no se pregunta, no crece."</p>
+    </footer>
+  </div>
+
+  <script>
+    // Función para desplazarse suavemente a una sección
+    function scrollToSection(sectionId) {
+      document.getElementById(sectionId).scrollIntoView({
+        behavior: 'smooth'
+      });
+    }
+    
+    // Función para mostrar/ocultar contenido adicional
+    function toggleContent(elementId) {
+      const element = document.getElementById(elementId);
+      if (element.style.display === 'none' || element.style.display === '') {
+        element.style.display = 'block';
+      } else {
+        element.style.display = 'none';
+      }
+    }
+    
+    // Añadir interactividad a las tarjetas
+    document.addEventListener('DOMContentLoaded', function() {
+      const cards = document.querySelectorAll('.card');
+      
+      cards.forEach(card => {
+        card.addEventListener('click', function(e) {
+          // Solo activar si no se hizo clic en un elemento interactivo interno
+          if (!e.target.closest('.interactive-element')) {
+            this.classList.toggle('expanded');
+          }
+        });
+      });
+      
+      // Añadir animaciones al hacer scroll
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      };
+      
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('fade-in');
+          }
+        });
+      }, observerOptions);
+      
+      // Observar elementos con clase fade-in pero que aún no se han mostrado
+      document.querySelectorAll('.fade-in').forEach(el => {
+        observer.observe(el);
+      });
+    });
+  </script>
+</body>
+</html>
